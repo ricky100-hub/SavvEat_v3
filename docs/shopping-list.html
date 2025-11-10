@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>購物清單 - SavvEat</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .shopping-section {
+            padding: 6rem 0 4rem;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+            min-height: 100vh;
+        }
+
+        .shopping-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .shopping-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .shopping-header h1 {
+            font-size: 2.2rem;
+            color: #222;
+            margin-bottom: 0.5rem;
+        }
+
+        .shopping-header p {
+            font-size: 1.2rem;
+            color: #666;
+        }
+
+        .shopping-list {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+        }
+
+        .category-title {
+            font-size: 1.4rem;
+            color: #4CAF50;
+            margin: 1.5rem 0 1rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #eee;
+        }
+
+        .shopping-item {
+            display: flex;
+            align-items: center;
+            padding: 1rem 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .shopping-item:last-child {
+            border-bottom: none;
+        }
+
+        .item-checkbox {
+            margin-right: 1rem;
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+
+        .item-icon {
+            font-size: 1.5rem;
+            margin-right: 1rem;
+            width: 40px;
+            text-align: center;
+            color: #4CAF50;
+        }
+
+        .item-details {
+            flex: 1;
+        }
+
+        .item-name {
+            font-weight: 500;
+            color: #333;
+            font-size: 1.1rem;
+        }
+
+        .item-quantity {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .shopping-item.checked .item-name,
+        .shopping-item.checked .item-quantity {
+            text-decoration: line-through;
+            color: #999;
+        }
+
+        .shopping-actions {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .shopping-actions .btn-primary,
+        .shopping-actions .btn-secondary {
+            padding: 12px 24px;
+        }
+
+        @media (max-width: 768px) {
+            .shopping-header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .shopping-list {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h2>Savv<span>Eat</span></h2>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="preferences.html">Profile</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Shopping List Section -->
+    <section class="shopping-section">
+        <div class="container shopping-container">
+            <div class="shopping-header">
+                <h1>購物清單</h1>
+                <p>肉鬆蒜蓉茄子（4人份量）</p>
+            </div>
+
+            <div class="shopping-list">
+                <h2 class="category-title">肉類</h2>
+                <div class="shopping-item">
+                    <input type="checkbox" class="item-checkbox" id="item1">
+                    <div class="item-icon">
+                        <i class="fas fa-drumstick-bite"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-name">瘦豬肉碎</div>
+                        <div class="item-quantity">4両 (約150克)</div>
+                    </div>
+                </div>
+
+                <h2 class="category-title">蔬菜類</h2>
+                <div class="shopping-item">
+                    <input type="checkbox" class="item-checkbox" id="item2">
+                    <div class="item-icon">
+                        <i class="fas fa-eggplant"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-name">茄子</div>
+                        <div class="item-quantity">1條 (約240克)</div>
+                    </div>
+                </div>
+
+                <div class="shopping-item">
+                    <input type="checkbox" class="item-checkbox" id="item3">
+                    <div class="item-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-name">蒜頭切末</div>
+                        <div class="item-quantity">幾粒</div>
+                    </div>
+                </div>
+
+                <div class="shopping-item">
+                    <input type="checkbox" class="item-checkbox" id="item4">
+                    <div class="item-icon">
+                        <i class="fas fa-oil-can"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-name">植物油</div>
+                        <div class="item-quantity">1½湯匙</div>
+                    </div>
+                </div>
+
+                <h2 class="category-title">調味料</h2>
+                <div class="shopping-item">
+                    <input type="checkbox" class="item-checkbox" id="item5">
+                    <div class="item-icon">
+                        <i class="fas fa-wine-bottle"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-name">生抽</div>
+                        <div class="item-quantity">2茶匙</div>
+                    </div>
+                </div>
+
+                <div class="shopping-item">
+                    <input type="checkbox" class="item-checkbox" id="item6">
+                    <div class="item-icon">
+                        <i class="fas fa-pepper-hot"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-name">白胡椒粉</div>
+                        <div class="item-quantity">少許</div>
+                    </div>
+                </div>
+
+                <div class="shopping-item">
+                    <input type="checkbox" class="item-checkbox" id="item7">
+                    <div class="item-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-name">糖</div>
+                        <div class="item-quantity">½茶匙</div>
+                    </div>
+                </div>
+
+                <div class="shopping-item">
+                    <input type="checkbox" class="item-checkbox" id="item8">
+                    <div class="item-icon">
+                        <i class="fas fa-wheat-awn"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-name">生粉</div>
+                        <div class="item-quantity">½茶匙</div>
+                    </div>
+                </div>
+
+                <div class="shopping-item">
+                    <input type="checkbox" class="item-checkbox" id="item9">
+                    <div class="item-icon">
+                        <i class="fas fa-wine-bottle"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-name">清水</div>
+                        <div class="item-quantity">1湯匙</div>
+                    </div>
+                </div>
+
+                <div class="shopping-item">
+                    <input type="checkbox" class="item-checkbox" id="item10">
+                    <div class="item-icon">
+                        <i class="fas fa-wine-bottle"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-name">鹽</div>
+                        <div class="item-quantity">½茶匙</div>
+                    </div>
+                </div>
+
+                <div class="shopping-item">
+                    <input type="checkbox" class="item-checkbox" id="item11">
+                    <div class="item-icon">
+                        <i class="fas fa-bottle-droplet"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-name">麻油</div>
+                        <div class="item-quantity">½茶匙</div>
+                    </div>
+                </div>
+
+                <div class="shopping-item">
+                    <input type="checkbox" class="item-checkbox" id="item12">
+                    <div class="item-icon">
+                        <i class="fas fa-wine-bottle"></i>
+                    </div>
+                    <div class="item-details">
+                        <div class="item-name">清水</div>
+                        <div class="item-quantity">3湯匙</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shopping-actions">
+                <a href="menu.html" class="btn-secondary">返回菜單</a>
+                <a href="#" class="btn-primary">完成購物</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Savv<span>Eat</span></h2>
+                    <p>Smart meal planning for a healthier you.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-column">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="index.html">Features</a></li>
+                            <li><a href="index.html#how-it-works">How It Works</a></li>
+                            <li><a href="index.html#download">Download</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SavvEat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Add functionality to mark items as checked/unchecked
+        document.addEventListener('DOMContentLoaded', function() {
+            const checkboxes = document.querySelectorAll('.item-checkbox');
+            
+            checkboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    const item = this.closest('.shopping-item');
+                    if (this.checked) {
+                        item.classList.add('checked');
+                    } else {
+                        item.classList.remove('checked');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

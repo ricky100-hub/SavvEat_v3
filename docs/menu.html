@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>菜單設計 - SavvEat</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .recipe-section {
+            padding: 6rem 0 4rem;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+            min-height: 100vh;
+        }
+
+        .recipe-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .recipe-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .recipe-header h1 {
+            font-size: 2.5rem;
+            color: #222;
+            margin-bottom: 1rem;
+        }
+
+        .recipe-image {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            margin-bottom: 2rem;
+        }
+
+        .recipe-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .recipe-content {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+        }
+
+        .recipe-section-title {
+            font-size: 1.5rem;
+            color: #4CAF50;
+            margin: 1.5rem 0 1rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #eee;
+        }
+
+        .ingredients-list, .marinade-list, .seasoning-list, .instructions-list {
+            padding-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .ingredients-list li, .marinade-list li, .seasoning-list li, .instructions-list li {
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+        }
+
+        .recipe-actions {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .recipe-actions .btn-primary,
+        .recipe-actions .btn-secondary {
+            padding: 12px 30px;
+        }
+
+        @media (max-width: 768px) {
+            .recipe-header h1 {
+                font-size: 2rem;
+            }
+            
+            .recipe-content {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h2>Savv<span>Eat</span></h2>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="preferences.html">Profile</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Recipe Section -->
+    <section class="recipe-section">
+        <div class="container recipe-container">
+            <div class="recipe-header">
+                <h1>肉鬆蒜蓉茄子（4人份量）</h1>
+                <div class="recipe-image">
+                    <img src="https://images.unsplash.com/photo-1603100871036-7c32a9c6fc95?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="肉鬆蒜蓉茄子">
+                </div>
+            </div>
+
+            <div class="recipe-content">
+                <h2 class="recipe-section-title">材料：</h2>
+                <ul class="ingredients-list">
+                    <li>瘦豬肉碎 4両 (約150克)</li>
+                    <li>茄子 1條 (約240克)</li>
+                    <li>蒜頭切末 幾粒</li>
+                    <li>植物油 1½湯匙</li>
+                </ul>
+
+                <h2 class="recipe-section-title">肉醃料：</h2>
+                <ul class="marinade-list">
+                    <li>生抽 2茶匙</li>
+                    <li>白胡椒粉 少許</li>
+                    <li>糖 ½茶匙</li>
+                    <li>生粉 ½茶匙</li>
+                    <li>清水 1湯匙</li>
+                </ul>
+
+                <h2 class="recipe-section-title">調味汁：</h2>
+                <ul class="seasoning-list">
+                    <li>鹽 ½茶匙</li>
+                    <li>生抽 1茶匙</li>
+                    <li>麻油 ½茶匙</li>
+                    <li>白胡椒粉 少許</li>
+                    <li>糖 ½茶匙</li>
+                    <li>清水 3湯匙</li>
+                </ul>
+
+                <h2 class="recipe-section-title">做法：</h2>
+                <ol class="instructions-list">
+                    <li>碎肉和醃料拌勻，醃片刻</li>
+                    <li>茄子去蒂後洗淨，切成菱角形狀</li>
+                    <li>於易潔鑊下½湯匙油，加入碎肉炒至8成熟，盛起備用</li>
+                    <li>用1湯匙油炒茄子，爆香蒜茸</li>
+                    <li>加入適量水分將茄子煮至軟身</li>
+                    <li>然後加入碎肉、調味汁煮至滾及碎肉全熟即成</li>
+                </ol>
+            </div>
+
+            <div class="recipe-actions">
+                <a href="shopping-list.html" class="btn-primary">Add to Shopping Cart</a>
+                <a href="preferences.html" class="btn-secondary">Redesign Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Savv<span>Eat</span></h2>
+                    <p>Smart meal planning for a healthier you.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-column">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="index.html">Features</a></li>
+                            <li><a href="index.html#how-it-works">How It Works</a></li>
+                            <li><a href="index.html#download">Download</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SavvEat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
